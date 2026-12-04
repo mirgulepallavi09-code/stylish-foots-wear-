@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cozy Steps | Footwear for Everyone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="home">
+<div class="topline">A LITTLE MORE COMFORT, EVERY STEP · FREE SHIPPING OVER ₹2,499</div>
+<header class="header">
+ <a class="brand" href="#" data-home><span class="brand-icon">✳</span> cozy<span>steps</span></a>
+ <button class="menu" id="menu" aria-label="Open menu">☰</button>
+ <nav id="nav"><a href="#browse-collections" data-open-collections>Shop all</a><a href="#women-collection" data-nav-filter="women">Women</a><a href="#men-collection" data-nav-filter="men">Men</a><a href="#kids-collection" data-nav-filter="kids">Kids</a></nav>
+ <div class="actions"><button aria-label="Search">⌕</button><button aria-label="Shopping bag" id="bag">Bag <b id="count">0</b></button></div>
+</header>
+<main>
+<div class="home-slider" id="home-slider" role="region" aria-roledescription="carousel" aria-label="Featured collections">
+ <section class="hero hero-slide" data-hero-slide role="group" aria-roledescription="slide" aria-label="1 of 3">
+  <div class="hero-copy">
+   <p class="kicker"><i></i> WOMEN · INDIAN &amp; WESTERN</p>
+   <h1>Everyday<br><em>elegance.</em></h1>
+   <p class="intro">From festive juttis to easy everyday favourites, find a pair that feels like you.</p>
+   <div class="hero-note"><b>01</b><span>FESTIVE FAVOURITES</span><i></i><span>EVERYDAY EASE</span></div>
+  </div>
+  <div class="hero-visual">
+   <div class="sun"></div>
+   <div class="round-stamp">INDIAN<br>&amp; WESTERN <b>✳</b></div>
+   <img src="images/women/celebration-jutti.jpg" alt="Red embroidered women's juttis">
+   <div class="image-label"><span>THE CELEBRATION JUTTI</span><b>₹1,999</b></div>
+  </div>
+ </section>
+ <section class="hero hero-slide" data-hero-slide role="group" aria-roledescription="slide" aria-label="2 of 3" hidden>
+  <div class="hero-copy">
+   <p class="kicker"><i></i> MEN · INDIAN &amp; WESTERN</p>
+   <h1>Shoes for<br><em>every plan.</em></h1>
+   <p class="intro">Classic mojaris, everyday sneakers and sharp formals—comfort for work, weekends and celebrations.</p>
+   <div class="hero-note"><b>02</b><span>CLASSIC MOJARIS</span><i></i><span>MODERN COMFORT</span></div>
+  </div>
+  <div class="hero-visual">
+   <div class="sun"></div>
+   <div class="round-stamp">MADE FOR<br>EVERY PLAN <b>✳</b></div>
+   <img src="images/men/nawabi-mojari.jpg" alt="Men's traditional Indian mojari shoes">
+   <div class="image-label"><span>THE NAWABI MOJARI</span><b>₹2,199</b></div>
+  </div>
+ </section>
+ <section class="hero hero-slide" data-hero-slide role="group" aria-roledescription="slide" aria-label="3 of 3" hidden>
+  <div class="hero-copy">
+   <p class="kicker"><i></i> KIDS · LITTLE STEPS, BIG ADVENTURES</p>
+   <h1>Big days for<br><em>little feet.</em></h1>
+   <p class="intro">Play-ready sneakers, school shoes and colourful sandals for every little adventure.</p>
+   <div class="hero-note"><b>03</b><span>PLAY · EXPLORE</span><i></i><span>REPEAT WITH COMFORT</span></div>
+  </div>
+  <div class="hero-visual">
+   <div class="sun"></div>
+   <div class="round-stamp">FUN IN<br>EVERY STEP <b>✳</b></div>
+   <img src="images/kids/color-pop-sandal.jpg" alt="Colorful kids sandal with tan straps and coral details on a rock">
+   <div class="image-label"><span>THE COLOR POP SANDAL</span><b>₹1,499</b></div>
+  </div>
+ </section>
+ <div class="hero-slider-controls" role="group" aria-label="Featured collection controls">
+  <button class="hero-arrow" type="button" data-slide-prev aria-label="Previous collection">←</button>
+  <div class="hero-slide-pickers" role="group" aria-label="Choose a collection">
+   <button type="button" data-slide-to="0" aria-pressed="true">Women</button>
+   <button type="button" data-slide-to="1" aria-pressed="false">Men</button>
+   <button type="button" data-slide-to="2" aria-pressed="false">Kids</button>
+  </div>
+  <button class="hero-arrow" type="button" data-slide-next aria-label="Next collection">→</button>
+  <span class="hero-slide-status" data-slide-status aria-live="polite">01 / 03</span>
+ </div>
+</div>
+<section class="home-collection-link">
+ <a class="button dark" href="#browse-collections" data-open-collections>Shop by Collection <span>↗</span></a>
+</section>
+<section class="collection-showcase section" id="browse-collections">
+ <div class="collection-directory-toolbar"><button type="button" data-home>← Back to home</button></div>
+ <div class="section-title">
+  <div><p class="kicker">FIND YOUR NEXT FAVOURITE</p><h2>Shop by <em>collection.</em></h2></div>
+  <a class="category-view-all" href="#browse-collections">View all collections <span>↗</span></a>
+ </div>
+ <div class="category-grid">
+  <a class="category-card" href="#women-collection" data-nav-filter="women">
+   <div class="category-image"><img src="images/women/celebration-jutti.jpg" alt="Women's embroidered juttis"></div>
+   <div class="category-copy"><h3>Women</h3><p>Indian &amp; Western styles</p></div>
+  </a>
+  <a class="category-card" href="#men-collection" data-nav-filter="men">
+   <div class="category-image"><img src="images/men/nawabi-mojari.jpg" alt="Men's traditional mojari shoes"></div>
+   <div class="category-copy"><h3>Men</h3><p>Mojaris, sneakers &amp; more</p></div>
+  </a>
+  <a class="category-card" href="#kids-collection" data-nav-filter="kids">
+   <div class="category-image"><img src="images/kids/color-pop-sandal.jpg" alt="Colorful kids' sandal"></div>
+   <div class="category-copy"><h3>Kids</h3><p>Play-ready little steps</p></div>
+  </a>
+ </div>
+</section>
+<div class="marquee"><span>COMFORT IS ALWAYS IN SEASON ✳ WALK SOFTER ✳ COMFORT IS ALWAYS IN SEASON ✳ WALK SOFTER ✳</span></div>
+<section class="men-collection" id="men-collection">
+ <div class="collection-detail-toolbar"><button type="button" data-back-collections>← All collections</button></div>
+ <div class="women-collection-heading">
+  <div><p class="kicker">BUILT FOR EVERY OCCASION</p><h2>Our <em>men's collection.</em></h2></div>
+  <p>From traditional Indian mojaris and open-toe sandals to everyday sneakers, loafers and sharp formals, find a pair for every plan.</p>
+ </div>
+ <div class="women-collection-grid">
+  <a class="women-collection-card" href="#men-collection" data-nav-filter="men">
+   <img src="images/men/nawabi-mojari.jpg" alt="Men's traditional Indian mojari shoes">
+   <span>INDIAN · TRADITIONAL</span><strong>Classic mojari <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#men-collection" data-nav-filter="men">
+   <img src="images/men/weekend-loafer.jpg" alt="Men's brown leather loafers">
+   <span>WESTERN · SMART CASUAL</span><strong>Everyday loafers <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#men-collection" data-nav-filter="men">
+   <img src="images/men/boardroom-lace-ups.jpg" alt="Men's brown formal shoes">
+   <span>WESTERN · FORMAL</span><strong>Classic lace-ups <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#men-collection" data-nav-filter="men">
+   <img src="images/men/ridge-boots.jpg" alt="Men's brown leather boots">
+   <span>WESTERN · OUTDOOR</span><strong>Rugged boots <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#men-collection" data-nav-filter="men">
+   <img src="images/men/everyday-runner.jpg" alt="Men's running sneakers">
+   <span>WESTERN · SPORT</span><strong>Everyday sneakers <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#men-collection" data-nav-filter="men">
+   <img src="images/men/city-sneakers.jpg" alt="Pair of brown leather casual sneakers">
+   <span>WESTERN · CITY CASUAL</span><strong>Leather sneakers <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#men-collection" data-nav-filter="men">
+   <img src="images/men/open-toe-sandals.jpg" alt="Pair of black leather men's sandals">
+   <span>WESTERN · SUMMER</span><strong>Open-toe sandals <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#men-collection" data-nav-filter="men">
+   <img src="images/men/midnight-derby.jpg" alt="Pair of black men's dress shoes">
+   <span>WESTERN · OFFICE</span><strong>Black dress shoes <i>↗</i></strong>
+  </a>
+ </div>
+ <a class="button dark women-collection-cta" href="#men-collection" data-nav-filter="men">Shop men's styles <span>↗</span></a>
+</section>
+<section class="women-collection" id="women-collection">
+ <div class="collection-detail-toolbar"><button type="button" data-back-collections>← All collections</button></div>
+ <div class="women-collection-heading">
+  <div><p class="kicker">MADE FOR HER EVERY DAY</p><h2>Our <em>women's collection.</em></h2></div>
+  <p>From festive Indian juttis to everyday Western favourites, find a pair for every plan.</p>
+ </div>
+ <div class="women-collection-grid">
+  <a class="women-collection-card" href="#women-collection" data-nav-filter="women">
+   <img src="images/women/celebration-jutti.jpg" alt="Red embroidered women's juttis">
+   <span>INDIAN · FESTIVE</span><strong>Traditional juttis <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#women-collection" data-nav-filter="women">
+   <img src="images/women/evening-heels.jpg" alt="Ivory women's high heels">
+   <span>WESTERN · OCCASION</span><strong>Heels for the moment <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#women-collection" data-nav-filter="women">
+   <img src="images/women/embellished-sandals.jpg" alt="Champagne embellished women's sandals">
+   <span>INDIAN · FESTIVE</span><strong>Embellished sandals <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#women-collection" data-nav-filter="women">
+   <img src="images/women/city-ankle-boots.jpg" alt="Black women's ankle boots">
+   <span>WESTERN · CITY</span><strong>Boots for every day <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#women-collection" data-nav-filter="women">
+   <img src="images/women/midnight-flats.jpg" alt="Black embroidered women's flats">
+   <span>INDIAN · HAND FINISHED</span><strong>Embroidered flats <i>↗</i></strong>
+  </a>
+ </div>
+ <a class="button dark women-collection-cta" href="#women-collection" data-nav-filter="women">Shop women's styles <span>↗</span></a>
+</section>
+<section class="women-collection kids-collection" id="kids-collection">
+ <div class="collection-detail-toolbar"><button type="button" data-back-collections>← All collections</button></div>
+ <div class="women-collection-heading">
+  <div><p class="kicker">LITTLE STEPS, BIG ADVENTURES</p><h2>Our <em>kids' collection.</em></h2></div>
+  <p>Play-ready sneakers, school shoes and colorful sandals for every little adventure.</p>
+ </div>
+ <div class="women-collection-grid">
+  <a class="women-collection-card" href="#kids-collection" data-nav-filter="kids">
+   <img src="images/kids/little-cloud-sneakers.jpg" alt="Kids' white and orange sneakers">
+   <span>EVERYDAY · ACTIVE</span><strong>Everyday runners <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#kids-collection" data-nav-filter="kids">
+   <img src="images/kids/tiny-trekker.jpg" alt="Turquoise baby shoes">
+   <span>FIRST STEPS · SOFT</span><strong>Tiny trekkers <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#kids-collection" data-nav-filter="kids">
+   <img src="images/kids/garden-high-top.jpg" alt="Grey and lime kids high-top">
+   <span>OUTDOOR · HIGH-TOPS</span><strong>Little explorers <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#kids-collection" data-nav-filter="kids">
+   <img src="images/kids/playdate-sneakers.jpg" alt="Blue and pink kids sneakers">
+   <span>PLAYTIME · SNEAKERS</span><strong>Playdate pairs <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#kids-collection" data-nav-filter="kids">
+   <img src="images/kids/sunshine-sneakers.jpg" alt="Pink kids high-top sneaker on a leafy background">
+   <span>SUNSHINE · SNEAKERS</span><strong>Easy-on sneakers <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card" href="#kids-collection" data-nav-filter="kids">
+   <img src="images/kids/schoolday-classic.jpg" alt="Pair of black school shoes on a pale background">
+   <span>BACK TO SCHOOL · CLASSICS</span><strong>Schoolday shoes <i>↗</i></strong>
+  </a>
+  <a class="women-collection-card kids-sandal" href="#kids-collection" data-nav-filter="kids">
+   <img src="images/kids/color-pop-sandal.jpg" alt="Colorful kids sandal with tan straps and coral details on a rock">
+   <span>SUMMER · SANDALS</span><strong>Color-pop sandals <i>↗</i></strong>
+  </a>
+ </div>
+ <a class="button dark women-collection-cta" href="#kids-collection" data-nav-filter="kids">Shop kids' styles <span>↗</span></a>
+</section>
+<section class="promise section" id="about">
+ <div class="section-title"><div><p class="kicker">THE COZY STEPS PROMISE</p><h2>Little things.<br><em>Big comfort.</em></h2></div><p>Because the best days begin<br>with how you feel.</p></div>
+ <div class="promise-grid"><div><span>01 /</span><h3>Soft by nature</h3><p>Warm, touchable textures chosen for a gentle feel.</p></div><div><span>02 /</span><h3>Easy all day</h3><p>Comfort-first shapes for everyday wear and downtime.</p></div><div><span>03 /</span><h3>Made to be loved</h3><p>Timeless colours and versatile styles you'll reach for again.</p></div></div>
+</section>
+<section class="newsletter"><div><p class="kicker">A NOTE FROM THE COZY SIDE</p><h2>Stay warm<br><em>with us.</em></h2></div><form id="newsletter"><input type="email" placeholder="Enter your email address" required><button>Join the list ↗</button></form><p id="message">New launches, little treats and a softer kind of inbox.</p></section>
+</main>
+<footer><a class="brand" href="#" data-home><span class="brand-icon">✳</span> cozy<span>steps</span></a><p>Soft steps. Good days. © 2026 Cozy Steps</p><div><a href="#browse-collections" data-open-collections>Shop</a><a href="mailto:hello@cozysteps.example">Contact</a></div></footer>
+<script src="script.js"></script>
+</body></html>
